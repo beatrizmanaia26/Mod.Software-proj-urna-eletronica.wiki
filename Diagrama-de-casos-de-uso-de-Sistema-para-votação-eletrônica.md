@@ -4,7 +4,7 @@ Marcela Nalesso RA:
 Rafael Dias Silva Costa RA:
 Kayky Pires de Paula RA:
 
-# Diaagrama de caso de uso:
+# Diagrama de caso de uso:
 
 <img width="768" height="671" alt="image" src="https://github.com/user-attachments/assets/297df9f2-bc08-40f3-a112-8610ff7805b5" />
 
