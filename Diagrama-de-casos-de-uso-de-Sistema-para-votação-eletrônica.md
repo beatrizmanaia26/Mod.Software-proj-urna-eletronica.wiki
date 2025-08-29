@@ -6,7 +6,7 @@ Kayky Pires de Paula RA:<br>
 
 # Diagrama de caso de uso:
 
-<img width="768" height="671" alt="image" src="https://github.com/user-attachments/assets/297df9f2-bc08-40f3-a112-8610ff7805b5" />
+<img width="877" height="705" alt="image" src="https://github.com/user-attachments/assets/53a6dbed-8e91-4645-9e16-c15e48c6e19f" />
 
 # UC-01
 
