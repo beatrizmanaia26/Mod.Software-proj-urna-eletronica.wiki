@@ -1,8 +1,8 @@
 # Integrantes:
-Beatriz Manaia Lourenço Berto RA: 22.125.060-8
-Marcela Nalesso RA:
-Rafael Dias Silva Costa RA:
-Kayky Pires de Paula RA:
+Beatriz Manaia Lourenço Berto RA: 22.125.060-8 <br>
+Marcela Nalesso RA:<br>
+Rafael Dias Silva Costa RA:<br>
+Kayky Pires de Paula RA:<br>
 
 # Diagrama de caso de uso:
 
