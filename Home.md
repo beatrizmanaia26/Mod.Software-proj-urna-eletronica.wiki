@@ -10,7 +10,7 @@
 ## Introdução
 Projeto criado por:
 * [Beatriz Manaia](me passe o link do seu github) | RA: 
-* [Kayky Pires](me passe o link do seu github) | RA: 
+* [Kayky Pires](https://github.com/KaykyyPiress) | RA: 22.222.040-2
 * [Marcela Nalesso](https://github.com/Marcela1204) | RA: 222220113
 * [Rafael Dias](me passe o link do seu github) | RA: 
 
