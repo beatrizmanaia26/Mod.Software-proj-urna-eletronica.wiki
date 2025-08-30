@@ -19,7 +19,7 @@ Projeto criado por:
 <br>
 
 ## Apresentação do Problema
-# 🗳️ Sistema de Votação Eletrônica - UE
+### 🗳️ Sistema de Votação Eletrônica - UE
 
 ### 📖 Descrição
 Sua empresa foi contratada para modelar um novo sistema para votação eletrônica,  
