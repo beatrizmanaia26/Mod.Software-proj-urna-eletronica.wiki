@@ -9,10 +9,10 @@
 
 ## Introdução
 Projeto criado por:
-* [Beatriz Manaia](me passe o link do seu github) | RA: 
+* [Beatriz Manaia](https://github.com/beatrizmanaia26) | RA: 22.125.060-8
 * [Kayky Pires](https://github.com/KaykyyPiress) | RA: 22.222.040-2
-* [Marcela Nalesso](https://github.com/Marcela1204) | RA: 222220113
-* [Rafael Dias](me passe o link do seu github) | RA: 
+* [Marcela Nalesso](https://github.com/Marcela1204) | RA: 22.222.011-3
+* [Rafael Dias](https://github.com/rafadias008) | RA: 22.222.039-4
 
 * Link do git hub: 
 * Link do git hub2: 
