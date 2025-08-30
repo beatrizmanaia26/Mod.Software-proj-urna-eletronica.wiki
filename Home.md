@@ -18,8 +18,7 @@ Projeto criado por:
 * Link do git hub2: 
 <br>
 
-## Apresentação do Problema
-### 🗳️ Sistema de Votação Eletrônica - UE
+## Apresentação do Problema: Sistema de Votação Eletrônica - UE
 
 ### 📖 Descrição
 Sua empresa foi contratada para modelar um novo sistema para votação eletrônica,  
