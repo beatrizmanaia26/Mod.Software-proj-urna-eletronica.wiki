@@ -82,5 +82,6 @@ Os requisitos apresentados devem ser detalhados pela sua empresa conforme as boa
 
 
 ## Entregas
+[1. Detalhamento dos Casos de Uso](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/1.-Especifica%C3%A7%C3%A3o-do-Diagrama-de-Casos-de-Uso)   
 
 ## Métodos
