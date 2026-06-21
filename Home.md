@@ -82,6 +82,17 @@ Os requisitos apresentados devem ser detalhados pela sua empresa conforme as boa
 
 
 ## Entregas
-[1. Detalhamento do Diagrama de Casos de Uso](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/1.-Detalhamento-do-Diagrama-de-Casos-de-Uso)   
+[1. Detalhamento do Diagrama de Casos de Uso](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/1.-Detalhamento-do-Diagrama-de-Casos-de-Uso) 
+  
+[2. Diagrama de Classe](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/2.-Diagrama-de-Classe)   
+
+[3. Diagrama de Sequência](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/3.-Diagrama-de-Sequência)   
+
+[4. Diagrama de Estado](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/4.-Diagrama-de-Estados)   
+
+[5. Diagrama de Atividade](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/5.-Diagrama-de-Atividade)   
+
+[6. Diagrama de Componente e Implantação](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/6.-Diagrama-de-Componentes-e-Implantação)   
+
 
 ## Métodos
